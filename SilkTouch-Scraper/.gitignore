@@ -1,0 +1,4 @@
+books.csv
+*.pyc
+__pycache__/
+.env
